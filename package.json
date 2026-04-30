@@ -1,0 +1,20 @@
+{
+  "name": "recurringops-playwright-tests",
+  "version": "1.0.0",
+  "description": "Automated E2E tests for RecurringOps Multi-Tenant SaaS - Phase 1",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "test:signup": "npx playwright test tests/01-tenant-signup.spec.js",
+    "test:isolation": "npx playwright test tests/02-tenant-isolation.spec.js",
+    "test:rbac": "npx playwright test tests/03-rbac.spec.js",
+    "test:superadmin": "npx playwright test tests/04-super-admin.spec.js",
+    "test:impersonate": "npx playwright test tests/05-impersonation.spec.js",
+    "test:audit": "npx playwright test tests/06-audit-logs.spec.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
